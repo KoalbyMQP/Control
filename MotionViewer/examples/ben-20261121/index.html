@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ava · Ben Motion Replay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="identity"><span class="identity-mark" aria-hidden="true"></span><strong>Ava</strong><span>Motion Replay</span></div>
+    <span class="mode">Ben · model_111998.pt</span>
+  </header>
+
+  <main>
+    <section id="view" aria-label="3D robot replay">
+      <div class="scene-info">
+        <span id="source">Loading local trajectory…</span>
+        <span id="badge">Loading</span>
+      </div>
+      <div class="scene-tools">
+        <span class="view-help">Drag to orbit · Scroll to zoom · Right-drag to pan</span>
+        <button id="home" type="button">Reset view</button>
+      </div>
+    </section>
+
+    <aside aria-label="Replay data">
+      <div class="panel-heading"><h1>Frame details</h1><label class="toggle"><input type="checkbox" id="follow" checked> Follow robot</label></div>
+      <div class="metrics">
+        <div><span>Simulation time</span><strong id="time">—</strong></div>
+        <div><span>Episode</span><strong id="episode">—</strong></div>
+        <div><span>Control step</span><strong id="step">—</strong></div>
+        <div><span>Recorded frame</span><strong id="frame">—</strong></div>
+      </div>
+      <p id="reason" role="status"></p>
+
+      <section class="data-section" aria-labelledby="events-title">
+        <div class="section-heading"><h2 id="events-title">Terminations & resets</h2><span id="resetcount"></span></div>
+        <div id="events"></div>
+      </section>
+      <section class="data-section joints-section" aria-labelledby="joints-title">
+        <div class="section-heading"><h2 id="joints-title">Measured joint angles</h2><span>rad</span></div>
+        <div id="joints"></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="transport">
+      <button id="prev" type="button" aria-label="Previous frame">←</button>
+      <button id="play" type="button" disabled>Play</button>
+      <button id="next" type="button" aria-label="Next frame">→</button>
+      <select id="speed" aria-label="Playback speed">
+        <option value="0.25">0.25×</option>
+        <option value="0.5">0.5×</option>
+        <option value="1" selected>1×</option>
+        <option value="2">2×</option>
+      </select>
+      <span id="duration">—</span>
+      <span class="shortcut">Space: Play / Pause</span>
+    </div>
+    <input id="seek" aria-label="Recorded frame timeline" type="range" min="0" max="0" value="0" step="1">
+    <div class="footnote">Recorded joints + root pose · Kinematic replay · No interpolation across resets · No live policy or physics</div>
+  </footer>
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

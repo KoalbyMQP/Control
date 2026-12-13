@@ -1,0 +1,86 @@
+{
+  "source_quaternion_order": "xyzw",
+  "checkpoint_sha256": "1f3dd2eb7ebed81f4f5172678b838f32e04e7ebaa6a63678b61a732493fecc74",
+  "usd_sha256": "2c670a03afb373998f354fb1d8668b17086ab193e0ba344094d3b72a9f5ba23d",
+  "source_commit": "317da332567b5fb5aa7e2b81aeec1e2fa2df3327",
+  "runtime_contract_sha256": "b1b3eb70d91092254c9679a55268fb0dcf92de678895d0acdd539a7cefa14732",
+  "observation_group_dimensions": {
+    "policy": [
+      175
+    ],
+    "critic": [
+      79
+    ]
+  },
+  "action_dimension": 13,
+  "schema": "ava-motion-v1",
+  "source_kind": "isaac_runtime",
+  "joint_names": [
+    "tn__leftpecjoint_VI8",
+    "tn__rightpecjoint_kJ9",
+    "tn__chestyawjoint_kJ9",
+    "tn__leftshoulderjoint_dPD",
+    "tn__rightshoulderjoint_sQE",
+    "tn__chestrolljoint_yKA",
+    "tn__leftelbowjoint_xKA",
+    "tn__rightelbowjoint_hMB",
+    "tn__chestpitchjoint_hMB",
+    "tn__leftwristjoint_xKA",
+    "tn__rightwristjoint_hMB",
+    "tn__leftpelvisliftjoint_aSBG",
+    "tn__rightpelvisliftjoint_pTCH",
+    "tn__leftpelvistwistjoint_oTBH",
+    "tn__rightpelvistwistjoint_YV0CI",
+    "tn__leftthighjoint_xKA",
+    "tn__rightthighjoint_hMB",
+    "tn__leftcalfjoint_jJ9",
+    "tn__rightkneejoint_yKA",
+    "tn__leftanklejoint_xKA",
+    "tn__rightanklejoint_hMB"
+  ],
+  "body_names": [
+    "tn__base_linkchesthead_wQF",
+    "tn__leftpeclink_mG8",
+    "tn__rightpeclink_WI9",
+    "tn__chestyawlink_WI9",
+    "tn__leftshoulderlink_uND",
+    "tn__rightshoulderlink_ePE",
+    "tn__chestrolllink_kJA",
+    "tn__leftelbowlink_jJA",
+    "tn__rightelbowlink_yKB",
+    "tn__chestpitchlink_yKB",
+    "tn__leftwristlink_jJA",
+    "tn__rightwristlink_yKB",
+    "tn__leftpelvisliftlink_rQBG",
+    "tn__rightpelvisliftlink_bSCH",
+    "tn__leftpelvistwistlink_aSBH",
+    "tn__rightpelvistwistlink_pTCI",
+    "tn__leftthighlink_jJA",
+    "tn__rightthighlink_yKB",
+    "tn__leftcalflink_VI9",
+    "tn__rightcalflink_kJA",
+    "tn__leftfootlink_VI9",
+    "tn__rightfootlink_kJA"
+  ],
+  "root_link_name": "tn__base_linkchesthead_wQF",
+  "step_dt": 0.02,
+  "env_ids": [
+    0
+  ],
+  "env_origins": [
+    [
+      -92.0,
+      -252.0,
+      0.0
+    ]
+  ],
+  "quaternion_order": "wxyz",
+  "units": {
+    "angle": "rad",
+    "length": "m",
+    "time": "s"
+  },
+  "frame": "simulation_world",
+  "root_semantics": "root_link_not_com",
+  "step_source_sha256": "9c6ca6b5df415032bd399199d2107c6e09d9b22801b9cc7199def40fec948bdd"
+}
